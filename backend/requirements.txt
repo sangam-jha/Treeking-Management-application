@@ -1,0 +1,12 @@
+Flask==3.0.3
+Flask-RESTful==0.3.10
+Flask-Security-Too==5.4.3
+Flask-SQLAlchemy==3.1.1
+Flask-Cors==4.0.1
+redis==7.4.0  # celery 5.3.6 pulls kombu 5.7.x which requires redis-py >= 6.1.0
+celery==5.3.6
+bcrypt==4.0.1  # passlib 1.7.4 (pulled by Flask-Security-Too) expects bcrypt<4.1 (removes the "error reading bcrypt version" startup warning)
+werkzeug==3.0.3
+email-validator==2.1.1
+setuptools<81  # pkg_resources is required by passlib (used by Flask-Security-Too)
+packaging>=23.2

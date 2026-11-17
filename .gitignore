@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database & generated files (created programmatically at runtime)
+backend/instance/
+backend/static/
+backend/sent_emails.log
+backend/celerybeat-schedule*
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
